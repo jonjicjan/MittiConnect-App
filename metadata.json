@@ -1,0 +1,6 @@
+{
+  "name": "AgriWork AI",
+  "description": "Smart agricultural labor ecosystem & AI job marketplace for farmers and workers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
